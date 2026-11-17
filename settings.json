@@ -91,7 +91,10 @@
         "**/.settings": true
     },
     // Ignore Git repos in the specified folders to prevent Explorer from greying out files in nested repos.
-    "git.ignoredRepositories": ["C:\\Users\\DavidTang"],
+    "git.ignoredRepositories": [
+        "/Users/davidtang", // macOS
+        "C:\\Users\\DavidTang" // Windows
+    ],
     "json.schemaDownload.trustedDomains": {
         // Official URL shortener domain owned and used exclusively by Microsoft
         "https://aka.ms/": true,
