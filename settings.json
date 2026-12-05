@@ -66,6 +66,10 @@
     "editor.fontFamily": "'Cascadia Code', 'Noto Sans HK', 'Noto Sans SC'",
     // Cascadia Code supports ligatures.
     "editor.fontLigatures": true,
+    // Set explicitly for consistent font size across platforms.
+    // Default (Windows): 14
+    // Default (macOS): 12
+    "editor.fontSize": 14,
     // Set such that I do not have to worry about the format.
     "editor.formatOnSave": true,
     // Set for me to better observe the whitespaces.
@@ -107,8 +111,8 @@
     // With Cygwin, one is able to install extra packages like `jq` easily.
     // Terminal Shell Integration supports Git Bash and pwsh on Windows.
     "terminal.integrated.defaultProfile.windows": "Git Bash",
-    // Without this, the suggestions will not show up in the terminal.
-    "terminal.integrated.suggest.enabled": true,
+    // Set the value to that of "editor.fontSize".
+    "terminal.integrated.fontSize": 14,
     "terminal.integrated.profiles.windows": {
         "Cygwin": {
             // Start bash, not mintty, or a separate window will be started.
@@ -121,6 +125,8 @@
             }
         }
     },
+    // Without this, the suggestions will not show up in the terminal.
+    "terminal.integrated.suggest.enabled": true,
     // This is a neat feature.
     "terminal.integrated.tabs.enabled": true,
     // Adjust the colour scheme automatically according to the OS setting.
@@ -214,7 +220,9 @@
     "markdown.extension.list.indentationSize": "inherit",
     // Noto Sans HK and Noto Sans SC are added as fallbacks for consistent rendering of Chinese characters.
     // Default: "-apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif"
-    "markdown.preview.fontFamily": "'Segoe WPC', 'Segoe UI', 'Noto Sans HK', 'Noto Sans SC'",
+    "markdown.preview.fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', 'Noto Sans HK', 'Noto Sans SC', system-ui, 'Ubuntu', 'Droid Sans', sans-serif",
+    // Set the value to that of "editor.fontSize".
+    "markdown.preview.fontSize": 14,
     // The feature adds a small line on top of a table, which I do not need.
     "markdown-table-formatter.enableSort": false,
     // The path to the markdownlint configuration file located in the user's home directory
